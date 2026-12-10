@@ -70,6 +70,7 @@ get_skill_files() {
                 skills/oss-review/list-pr-status.md
                 skills/oss-review/list-prs.md
                 skills/oss-review/merge-pr.md
+                skills/oss-review/close-prs.md
                 skills/oss-review/backport-pr.md
                 skills/oss-review/pr-report.sh
             "
@@ -143,6 +144,7 @@ GUIDELINE_COMMANDS=(
     "oss-review|list-pr-status.md|oss-list-pr-status|List all your open PRs with status summary"
     "oss-review|list-prs.md|oss-list-prs|List all open PRs in the repository"
     "oss-review|merge-pr.md|oss-merge-pr|Merge a PR after verifying requirements"
+    "oss-review|close-prs.md|oss-close-prs|Close a batch of open PRs after a single confirmation"
     "oss-review|backport-pr.md|oss-backport-pr|Cherry-pick a merged PR onto another branch"
     "oss-ci|fix-ci-errors.md|oss-fix-ci-errors|Download CI reports, identify errors, and fix them"
     "oss-ci|fix-sonarcloud.md|oss-fix-sonarcloud|Fix SonarCloud issues for a given rule"
