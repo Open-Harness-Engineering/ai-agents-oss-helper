@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "oss-helper",
-  "version": "0.0.0-dev.sha34a636e004d0ba08cad3643de93dbc72ddd1d346756d49d5eabf5550dd449207",
+  "version": "0.0.0-dev.sha83c846933ae572dd818fa31830b23799974cb571855d8458d29fef184bccbf61",
   "description": "Open source maintenance skills, commands, agents and workflows",
   "author": { "name": "Open Harness Engineering" },
   "repository": "https://github.com/Open-Harness-Engineering/ai-agents-oss-helper",

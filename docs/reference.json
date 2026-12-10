@@ -65,6 +65,10 @@
       "summary": "Merges a PR after verifying CI is green, discussions are resolved and approvals are met; squash-merges and deletes the branch.",
       "usage": ["/oss-merge-pr 138"]
     },
+    "oss-close-prs": {
+      "summary": "Closes a batch of open PRs in one pass after a single confirmation. Candidates come from an explicit list of numbers or from author, label and staleness filters; each PR is closed with a courteous, operator-approved note. Never closes all open PRs by default.",
+      "usage": ["/oss-close-prs numbers=\"41 58 60\"", "/oss-close-prs author=dependabot stale=30", "/oss-close-prs label=\"wontfix\""]
+    },
     "oss-backport-pr": {
       "summary": "Cherry-picks a merged PR onto a maintenance/release branch. The target branch is required; the remote defaults to origin.",
       "usage": ["/oss-backport-pr 138 branch=1.x", "/oss-backport-pr 138 branch=1.x remote=upstream"]

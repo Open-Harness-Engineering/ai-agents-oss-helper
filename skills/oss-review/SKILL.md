@@ -31,4 +31,5 @@ After initialization, read and follow the appropriate guideline file based on th
 | List all their open PRs with status summary | `list-pr-status.md` |
 | Browse open PRs in the repo | `list-prs.md` |
 | Merge a PR | `merge-pr.md` |
+| Close a batch of open PRs after one confirmation | `close-prs.md` |
 | Backport a merged PR to another branch | `backport-pr.md` |

@@ -49,6 +49,7 @@ The OSS Helper provides guidelines for the following tasks. For agents with skil
 | Backport a PR | `/oss-backport-pr` | Cherry-pick a merged PR onto a maintenance/release branch |
 | Address review | `/oss-address-review` | Address review feedback on a PR |
 | Merge a PR | `/oss-merge-pr` | Merge a PR after verifying all requirements are met |
+| Close a batch of PRs | `/oss-close-prs` | Close a batch of open PRs (by list or by author/label/staleness) after a single confirmation, posting a courteous note on each |
 | Triage security report | `/oss-triage-security-report` | Triage an inbound security vulnerability report |
 | Drive a security case | `/oss-security-case` | Drive one security report through triage, reporter reply, CVE, sanitized issue, fix, backports and CVE draft, stopping at every maintainer gate (a Claude Code workflow; other agents follow the same graph by hand) |
 | Draft CVE advisory | `/oss-draft-cve` | Draft a project-specific CVE advisory page plus the CVE Record Format JSON |

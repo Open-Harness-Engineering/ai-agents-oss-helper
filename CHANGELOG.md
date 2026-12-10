@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `/oss-close-prs` command in the `oss-review` skill: close a batch of open PRs
+  (selected by an explicit list or by author/label/staleness filters) after a
+  single confirmation, posting a courteous, operator-approved note on each.
 - Claude Code and Codex marketplace catalogs, a shared assembled plugin bundle,
   Gemini native skill/extension packaging, and a Bob Shell context adapter.
 - Local builds for all six supported agents.
